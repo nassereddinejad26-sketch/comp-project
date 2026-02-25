@@ -1,231 +1,110 @@
-<!doctype html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Luxury Valentine Card</title>
-  <meta name="description" content="An elegant Valentine page with soft animations and a teddy 🧸">
-  <style>
-    :root{
-      --bg-1:#0b0b10;
-      --bg-2:#1a0f15;
-      --ink:#f5f7fb;
-      --muted:#c9c9cf;
-      --accent:#ff4d6d;
-      --accent-2:#d6336c;
-      --gold:#f5c16c;
-      --glass: rgba(255,255,255,.08);
-      --stroke: rgba(255,255,255,.18);
-      --shadow: 0 10px 30px rgba(0,0,0,.35);
-    }
-
-    html,body{
-      height:100%;
-      background:
-        radial-gradient(1100px 700px at 15% 20%, rgba(255,77,109,.08), transparent 40%),
-        radial-gradient(900px 600px at 85% 70%, rgba(245,193,108,.08), transparent 45%),
-        linear-gradient(120deg, var(--bg-1), var(--bg-2) 45%, var(--bg-1));
-      color:var(--ink);
-      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-      line-height:1.7;
-      overflow-x:hidden;
-    }
-
-    body::before{
-      content:"";
-      position:fixed; inset:0;
-      background: radial-gradient(60% 60% at 50% 50%, transparent 60%, rgba(0,0,0,.35));
-      pointer-events:none;
-    }
-
-    .wrap{
-      min-height:100%;
-      display:grid;
-      place-items:center;
-      padding: clamp(16px, 3vw, 32px);
-    }
-
-    .card{
-      width:min(100%, 980px);
-      background:var(--glass);
-      border:1px solid var(--stroke);
-      border-radius:28px;
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
-      padding:clamp(18px, 2.5vw, 28px);
-      position:relative;
-      overflow:hidden;
-    }
-
-    .grid{
-      display:grid;
-      grid-template-columns: 1.2fr .9fr;
-      gap: 28px;
-      align-items:center;
-    }
-
-    @media (max-width:900px){
-      .grid{ grid-template-columns:1fr; }
-    }
-
-    h1{
-      margin:0;
-      font-size: clamp(30px, 4.5vw, 56px);
-      background: linear-gradient(90deg, #fff, #ffe8d1, #ffb3c1, #fff);
-      -moz-background-clip:text;
-      color:transparent;
-    }
-
-    .tagline{
-      color:var(--muted);
-      font-size:18px;
-      margin-top:12px;
-    }
-
-    .actions{
-      margin-top:20px;
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-
-    .btn{
-      cursor:pointer;
-      border:0;
-      padding:12px 18px;
-      font-weight:700;
-      border-radius:14px;
-      background: linear-gradient(180deg, #ffe7b1, #f5c16c);
-      color:#201a17;
-    }
-
-    .btn-ghost{
-      cursor:pointer;
-      border:1px solid rgba(255,255,255,.2);
-      padding:12px 16px;
-      font-weight:700;
-      border-radius:14px;
-      color:#ffe3ea;
-      background: rgba(255,255,255,.04);
-    }
-
-    .secret{
-      margin-top:18px;
-      display:none;
-      color:#ffe8f0;
-    }
-
-    .secret.show{
-      display:block;
-      animation: fadeIn .5s ease;
-    }
-
-    @keyframes fadeIn{
-      from{ opacity:0; transform:translateY(6px) }
-      to{ opacity:1; transform:translateY(0) }
-    }
-
-    .teddy{
-      width:220px;
-      height:220px;
-      border-radius:28px;
-      display:grid;
-      place-items:center;
-      background: rgba(255,255,255,.06);
-      border:1px solid var(--stroke);
-      font-size:110px;
-      animation: floaty 6s ease-in-out infinite;
-    }
-
-    @keyframes floaty{
-      0%,100%{ transform:translateY(0) }
-      50%{ transform:translateY(-8px) }
-    }
-
-    footer{
-      margin-top:20px;
-      font-size:13px;
-      color:var(--muted);
-      display:flex;
-      justify-content:space-between;
-    }
-  </style>
-</head>
-<body>
-
-<main class="wrap">
-  <section class="card">
-    <div class="grid">
-
-      <div>
-        <h1>Happy Valentine’s Day 🧸❤️</h1>
-        <p class="tagline">
-          A touch of luxury and soft love — because the little details mean everything ✨
-        </p>
-
-        <div class="actions">
-          <button class="btn" id="surpriseBtn">Open the surprise</button>
-          <button class="btn-ghost" id="rainBtn">Soft hearts rain</button>
-        </div>
-
-        <div class="secret" id="secret">💌 <strong>From me to you:</strong><br>
-          Your presence alone colors my world.  
-          I love you today, tomorrow, and always.
-        </div>
-      </div>
-
-      <div style="display:grid;place-items:center;">
-        <div class="teddy">🧸</div>
-      </div>
-
+<!DOCTYPE html>
+<html lang="eng">
+<html>
+    <head>
+        <title>ibtisam comp</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: 'Segoe UI', Tahoma, sans-serif;
+                background: linear-gradient(to right, #0f2027,#203a43,#2c5364);
+                color: #f1f1f1;
+                line-height: 1.7;
+            }
+            .container {
+                width: 85%;
+                margin: auto;
+                padding: 40px 0;
+            }
+            .section {
+                background: rgba(0,0,0,0.4);
+                padding: 25px;
+                border-radius: 15px;
+                margin-bottom: 30px;
+                box-shadow: 0 0 20px rgba(0,255,255,0.2);
+                transition: 0.3s;
+            }
+            .section:hover { transform: scale(1.02); }
+            .analysis-title {
+                text-align: center;
+                font-size: 28px;
+                margin-top: 50px;
+                color: #ff00cc;
+                text-shadow: 0 0 10px #ff00cc;
+            }
+            p:first-of-type {
+                text-indent: 50px;
+            }
+            p:nth-of-type(2) {
+                text-indent: -50px;
+                margin-left: 50px;
+            }
+            ol {
+                line-height: 1;
+                margin: 0;
+                padding-left: 40px;
+                background-color: rgba(225,225,225,0.5);
+            }
+            ol li:last-child{
+                margin-bottom: 10px;
+                font-size: 18px;
+            }
+            .GA-subhead {
+                font-family: serif;
+                font-size: 16pt;
+                text-align: center;
+                font-weight: bold;
+                font-style: italic;
+                text-transform: uppercase;
+                line-height: 1;
+                margin-top: 0;
+                margin-bottom: 20pt;
+            }
+            h1 {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+    <h1>Review of the Gaming Market</h1>
+    <p>The golden age of video gaming arrived in the 1980s when popular arcade games were released and from then the home console industry really took off. Gaming technology has come a long way since the early days and continues to develop at a relentless pace. The gaming industry is worth around USD 250 billion worldwide and has never been more popular. The biggest titles comfortably generate more income than blockbuster movies. However, the sale of consoles and video games has seen a steady decline in recent years. The gaming world is changing. Dedicated game consoles are expensive and non-portable so it is not surprising that industry growth is coming from other sources. Gaming on tablets and smartphones is growing rapidly, as are streaming services and games played through web browsers and social-networking sites.</p><br><br>
+    <p>Gaming is no longer a hobby exclusively enjoyed by the young. Generations of video gamers have grown up and these parents are now playing video games with their own children. In addition to this the increased use of smartphones has changed the gaming demographic dramatically. It is thought that 86% of internet users play games on an electronic device, and nearly every internet user has a smartphone able to run games. The average gamer age has increased to 37 and just under 50% of the gaming audience is now made up of women. The growth in popularity of tablets and smartphones means more people are playing mobile games than ever before.</p>
+    <p>Games
+Today's games are increasingly reallistic and technologically advanced. They feature richly textured, full-colour graphics, amazing sound and complex interaction between player and system. There are a huge variety of games available for all demographics and audiences, including young children and the elderly. From action adventure games to puzzle games and simmulation games to strategy games, there is truly something for everyone. The majority of games are designed to entertain people but they can also educate, inform, persuade and stimulate the user. The best-selling games are highly-polished cinematic thrill-rides that take you on an emotional rollercoaster. Outstanding graphics, incredible storytelling and superb voice acting make the experience similar to watching a movie, the difference being that the gamer controls the action.
+</p><br>
+<p>Cloud gaming is a method of playing video games by accessing remote servers. Games are no longer downloaded and installed on a PC or game console. The streaming services send gaming information to an app or browser installed on the recipient’s device. The game is stored and played on the remote server but the user interacts with the content locally on their own device. Streaming services operate on a subscription basis where users pay for access to the streamed content. As a result gamers can purchase cheaper consoles without a disc drive and use digital cloud gaming services to access content.</p><br>
+<p>Games are categorised into commonly used game genres which are mainly based on their gameplay, interaction and category. Since 2018 simulation, puzzle and strategy games have seen the biggest growth of any genre. The top five gaming genres currently are:</p><br>
+<ol>
+    <li>Action Games</li>
+    <li>Sports Games</li>
+    <li>Adventure Games</li>
+    <li>Battle Royale Games</li>
+    <li>Role-Playing Games</li>
+</ol>
+<p class="GA-subhead">Gaming Analysis</p>
+<h2 class="GA-subhead">Action Games</h2>
+<p>Text about Action Games</p>
+<h2 class="GA-subhead">Adventure Games</h2>
+<p>Text about Adventure Games</p>
+<h2 class="GA-subhead">Role-Playing Games</h2>
+<p>Text about RPG</p>
+<div class="container">
+    <h1>Review of the gaming market</h1>
+    <div class="section">
+        <p>first paragraph</p>
     </div>
-
-    <footer>
-      <span>Made with soft details & love.</span>
-      <span>From my heart to yours 💖</span>
-    </footer>
-
-  </section>
-</main>
-
-<script>
-  const btn = document.getElementById("surpriseBtn");
-  const secret = document.getElementById("secret");
-  const rainBtn = document.getElementById( "rainBtn" );
-
-  btn.addEventListener("click", () => {
-    secret.classList.add("show");
-    btn.disabled = true;
-  });
-  rainBtn.addEventListener("click", () => {
-    for (let i = 0; i < 20; i++ ) {
-      const heart = document.createElement("div");
-      heart.innerHTML = "💖";
-      heart.style.position = "fixed";
-      heart.style.left = Math.random() * 100 + "vw";
-      heart.style.bottom = "-20px";
-      heart.style.fontSize = "20px";
-      heart.style.animation = "floatUp 4s ease forwards";
-      document.body.appendChild(heart);
-      setTimeout (() => heart.remove(), 4000);
-    }
-  } )
-</script>
-<style>
-  @keyframes floatUp {
-    from {
-      transform: translateY(0);
-      opacity: 0;
-    }
-    20% {
-      opacity: 1;
-    }
-    to {
-      transform: translateY(-110vh);
-      opacity: 0;
-    }
-  }
-</style>
-
+    <h2>top 5 generes</h2>
+    <div class="section">
+        <ol>
+            <li>Action Gmaes</li>
+            <li>Sports Games</li>
+            <li>Adventure Games</li>
+            <li>Battle royale games</li>
+            <li>role-pkaying games</li>
+        </ol>
+    </div>
+    <h2 class="analysis-title">Gaming Analysis</h2>
+</div>
 </body>
 </html>
